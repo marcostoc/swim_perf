@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(./venv/Scripts/pip install:*)",
+      "WebFetch(domain:www.aquatime.it)",
+      "WebFetch(domain:www.federnuoto.it)",
+      "WebFetch(domain:nuotosardegna.it)",
+      "WebFetch(domain:www.nuotosardegna.it)",
+      "Bash(./venv/Scripts/python.exe -c \":*)",
+      "Bash(./venv/Scripts/python.exe nuoto_sardegna_pb.py --test-pdf \"https://www.nuotosardegna.it/wp-content/uploads/2025/07/RIS_CREST_ESA.pdf\")",
+      "Bash(./venv/Scripts/python.exe nuoto_sardegna_pb.py)",
+      "Bash(./venv/Scripts/python.exe nuoto_sardegna_pb.py --test-pdf \"https://www.nuotosardegna.it/wp-content/uploads/2026/03/RIS_5PESA.pdf\")",
+      "Bash(ls c:/WORKSPACE/my_tools/Nuoto/output/*.png)",
+      "Bash(./venv/Scripts/python.exe db_setup.py)",
+      "Bash(./venv/Scripts/python.exe -c \"import sqlite3; conn=sqlite3.connect\\(''nuoto.db''\\); cur=conn.cursor\\(\\); cur.execute\\(''SELECT COUNT\\(*\\) FROM societa''\\); print\\(''Societa:'', cur.fetchone\\(\\)[0]\\); cur.execute\\(''SELECT nome FROM societa ORDER BY nome LIMIT 20''\\); [print\\('' '', r[0]\\) for r in cur.fetchall\\(\\)]\")",
+      "Bash(source venv/Scripts/activate)",
+      "Bash(python db_setup.py)",
+      "Bash(python -c \":*)"
+    ]
+  }
+}
