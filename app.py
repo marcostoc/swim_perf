@@ -443,7 +443,7 @@ def sezione_evento():
             f"Personal Best — {gara_row['evento']} "
             f"{'Maschi' if gara_row['sesso']=='M' else 'Femmine'} "
             f"{gara_row['categoria']} (vasca {gara_row['vasca']})"
-            + (f" — nati nel {anno_sel}" if anno_sel != "Tutti" else ""),
+            + (f" — nati nel {anno_nasc_sel}" if anno_nasc_sel != "Tutti" else ""),
         )
         st.dataframe(
             df_pb[["atleta", "anno_nascita", "societa", "pb_tempo"]]
